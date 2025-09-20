@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* tambahan styling kecil */
+html, body, #app {
+  height: 100%;
+}
