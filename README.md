@@ -1,30 +1,47 @@
 # explorer-frontend
 
-This template should help get you started developing with Vue 3 in Vite.
-
-## Recommended IDE Setup
-
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
-
-## Type Support for `.vue` Imports in TS
-
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
+README Frontend – Windows Explorer Project (Bun + Vue 3 + Vite)
+1. Clone Repository
 ```sh
+git clone https://github.com/elsanoviani/explorer-frontend.git
+cd explorer-frontend
+```
+
+2. Install Dependencies
+```sh
+Pastikan Bun sudah terinstall. Lalu jalankan:
 bun install
 ```
 
-### Compile and Hot-Reload for Development
+Bun akan membaca package.json dan menginstall semua dependency.
 
+3. Environment Variables
+```sh
+Buat file .env berdasarkan contoh .env.example:
+
+cp .env.example .env
+```
+
+Buka .env dan sesuaikan URL backend:
+```sh
+VITE_API_BASE_URL=http://localhost:3000
+```
+
+Catatan: Frontend akan memanggil API backend melalui URL ini.
+
+4. Run Frontend
+
+Jalankan development server dengan Bun:
 ```sh
 bun dev
 ```
+```sh
+Biasanya server berjalan di http://localhost:5173 (Vite default).
+
+Buka browser dan akses URL di atas.
+```
+
+Notes 
 
 ### Type-Check, Compile and Minify for Production
 
